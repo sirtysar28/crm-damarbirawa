@@ -1,0 +1,62 @@
+<?php
+
+// Terjemahan validasi Bahasa Indonesia (dipakai web installer & aplikasi)
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'required_unless' => ':attribute wajib diisi ketika :other tidak bernilai :values.',
+    'required_if' => ':attribute wajib diisi ketika :other bernilai :values.',
+    'nullable' => '',
+    'string' => ':attribute harus berupa teks.',
+    'integer' => ':attribute harus berupa angka.',
+    'numeric' => ':attribute harus berupa angka.',
+    'boolean' => ':attribute harus bernilai benar atau salah.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'url' => ':attribute harus berupa URL yang valid.',
+    'min' => [
+        'string' => ':attribute minimal :min karakter.',
+        'numeric' => ':attribute minimal :min.',
+        'file' => ':attribute minimal :min kilobyte.',
+    ],
+    'max' => [
+        'string' => ':attribute maksimal :max karakter.',
+        'numeric' => ':attribute maksimal :max.',
+        'file' => ':attribute maksimal :max kilobyte.',
+    ],
+    'between' => [
+        'numeric' => ':attribute harus di antara :min dan :max.',
+        'integer' => ':attribute harus di antara :min dan :max.',
+    ],
+    'in' => ':attribute tidak valid (pilihan: :values).',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'same' => ':attribute harus sama dengan :other.',
+    'image' => ':attribute harus berupa gambar.',
+    'file' => ':attribute harus berupa file.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'digits' => ':attribute harus :digits digit.',
+    'date' => ':attribute harus tanggal yang valid.',
+    'unique' => ':attribute sudah dipakai.',
+    'exists' => ':attribute tidak ditemukan.',
+    'alpha_dash' => ':attribute hanya boleh huruf, angka, tanda hubung, dan garis bawah.',
+
+    'attributes' => [
+        'db_connection' => 'Jenis database',
+        'db_host' => 'Database host',
+        'db_port' => 'Port database',
+        'db_database' => 'Nama database',
+        'db_username' => 'Username database',
+        'db_password' => 'Password database',
+        'app_name' => 'Nama aplikasi',
+        'app_url' => 'URL aplikasi',
+        'company_name' => 'Nama perusahaan',
+        'admin_name' => 'Nama admin',
+        'admin_email' => 'Email admin',
+        'admin_password' => 'Password admin',
+        'email' => 'Email',
+        'password' => 'Password',
+        'captcha' => 'Captcha',
+        'otp' => 'Kode OTP',
+        'logo' => 'Logo',
+        'favicon' => 'Favicon',
+    ],
+];
